@@ -1,17 +1,20 @@
-# Epigraphic Formula Patterns
+# Epi Formula Patterns Part
 
-🔑 `it.vedph.epigraphy.formula-patterns`.
+Epigraphic formula patterns part.
 
-- patterns (`EpiFormulaPattern[]`):
-  - eid (`string`)
-  - language\* (`string` 📚 `epi-formula-pattern-languages`)
-  - tag (`string` 📚 `epi-formula-pattern-tags`)
-  - tokens (`EpiFormulaToken[]`):
-    - tags (`string[]` 📚 `epi-formula-token-tags`, hierarchical)
-    - values (`string[]`)
-    - isOptional (`bool`)
-    - isPlaceholder (`bool`)
-    - note (`string`)
+🔑 `it.vedph.epigraphy.formula-patterns`
+
+- `patterns`\* (🧱 [`EpiFormulaPattern[]`](epi-formula-pattern.md)): the entries.
+
+## Thesauri
+
+- `patterns.language`: 📚 `epi-formula-pattern-languages`
+- `patterns.tag`: 📚 `epi-formula-pattern-tags`
+- `patterns.tokens.tags`: 📚 `epi-formula-token-tags`
+
+`epi-formula-token-tags` is hierarchical.
+
+## Patterns
 
 This model requires some explanation: a formula consists in 1 or more patterns. Each pattern is composed by 1 or more tokens. A token in this context is any string, whether it consists of a single word or of many words.
 

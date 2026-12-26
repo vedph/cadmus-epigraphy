@@ -23,13 +23,6 @@
         "physical-size-dim-tags"
       ]
     },
-    "it.vedph.epigraphy.support-frr": {
-      "thesauriIds": [
-        "physical-size-tags",
-        "physical-size-units",
-        "physical-size-dim-tags"
-      ]
-    },
     "it.vedph.epigraphy.support": {
       "thesauriIds": [
         "epi-support-materials",
@@ -46,6 +39,14 @@
         "epi-support-count-tags"
       ]
     },
+    "it.vedph.epigraphy.support-frr": {
+      "thesauriIds": [
+        "physical-size-tags",
+        "physical-size-units",
+        "physical-size-dim-tags",
+        "physical-grid-presets"
+      ]
+    },
     "it.vedph.epigraphy.technique": {
       "thesauriIds": [
         "epi-technique-groove-types",
@@ -56,7 +57,9 @@
   },
   "fragments": {
     "fr.it.vedph.epigraphy.ligatures": {
-      "thesauriIds": ["epi-ligature-types"]
+      "thesauriIds": [
+        "epi-ligature-types"
+      ]
     }
   }
 }
