@@ -1,0 +1,2634 @@
+{
+  "facets": [
+    {
+      "id": "inscription",
+      "label": "inscription",
+      "description": "The inscription facet",
+      "colorKey": "86ACEB",
+      "partDefinitions": [
+        {
+          "typeId": "it.vedph.external-ids",
+          "name": "external IDs",
+          "description": "External identifiers.",
+          "isRequired": true,
+          "colorKey": "2F4F4F",
+          "groupKey": "classification",
+          "sortKey": "a"
+        },
+        {
+          "typeId": "it.vedph.metadata",
+          "name": "metadata",
+          "description": "Miscellaneous metadata.",
+          "colorKey": "8B4513",
+          "groupKey": "classification",
+          "sortKey": "b"
+        },
+        {
+          "typeId": "it.vedph.categories",
+          "name": "categories",
+          "description": "Categories.",
+          "isRequired": true,
+          "colorKey": "98F8F8",
+          "groupKey": "classification",
+          "sortKey": "c"
+        },
+        {
+          "typeId": "it.vedph.index-keywords",
+          "name": "index keywords",
+          "description": "Keywords grouped in indexes.",
+          "colorKey": "588BBF",
+          "groupKey": "classification",
+          "sortKey": "d"
+        },
+        {
+          "typeId": "it.vedph.epigraphy.support",
+          "name": "support",
+          "description": "Epigraphic support.",
+          "isRequired": true,
+          "colorKey": "31AB54",
+          "groupKey": "epigraphy",
+          "sortKey": "e"
+        },
+        {
+          "typeId": "it.vedph.epigraphy.support-frr",
+          "name": "fragments",
+          "description": "Epigraphic support fragments.",
+          "colorKey": "82AE31",
+          "groupKey": "epigraphy",
+          "sortKey": "f"
+        },
+        {
+          "typeId": "it.vedph.epigraphy.scripts",
+          "name": "scripts",
+          "description": "Epigraphic scripts.",
+          "isRequired": true,
+          "colorKey": "31AB54",
+          "groupKey": "epigraphy",
+          "sortKey": "g"
+        },
+        {
+          "typeId": "it.vedph.epigraphy.signs",
+          "name": "signs",
+          "description": "Writing signs.",
+          "colorKey": "31A8AE",
+          "groupKey": "epigraphy",
+          "sortKey": "h"
+        },
+        {
+          "typeId": "it.vedph.epigraphy.technique",
+          "name": "technique",
+          "description": "Techniques and tools.",
+          "colorKey": "50E8A0",
+          "groupKey": "epigraphy",
+          "sortKey": "i"
+        },
+        {
+          "typeId": "it.vedph.geo.asserted-toponyms",
+          "name": "toponym",
+          "description": "Location toponym(s).",
+          "isRequired": true,
+          "colorKey": "806400",
+          "groupKey": "placement",
+          "sortKey": "j"
+        },
+        {
+          "typeId": "it.vedph.geo.asserted-locations",
+          "name": "location",
+          "description": "Geographic location(s).",
+          "isRequired": true,
+          "colorKey": "006400",
+          "groupKey": "placement",
+          "sortKey": "k"
+        },
+        {
+          "typeId": "it.vedph.historical-date",
+          "name": "date",
+          "description": "Historical date.",
+          "isRequired": false,
+          "colorKey": "F898F8",
+          "groupKey": "placement",
+          "sortKey": "l"
+        },
+        {
+          "typeId": "it.vedph.historical-events",
+          "name": "events",
+          "description": "Historical events.",
+          "isRequired": false,
+          "colorKey": "C898C8",
+          "groupKey": "general",
+          "sortKey": "m"
+        },
+        {
+          "typeId": "it.vedph.note",
+          "name": "note",
+          "description": "A free text note.",
+          "colorKey": "B0A0F8",
+          "groupKey": "general",
+          "sortKey": "n"
+        },
+        {
+          "typeId": "it.vedph.comment",
+          "name": "comment",
+          "description": "Comment.",
+          "colorKey": "B2E0AA",
+          "groupKey": "general",
+          "sortKey": "o"
+        },
+        {
+          "typeId": "it.vedph.doc-references",
+          "name": "references",
+          "description": "Documental references.",
+          "colorKey": "BEF0AA",
+          "groupKey": "references",
+          "sortKey": "p"
+        },
+        {
+          "typeId": "it.vedph.bibliography",
+          "name": "bibliography",
+          "description": "Bibliography.",
+          "colorKey": "20B2AA",
+          "groupKey": "references",
+          "sortKey": "q"
+        },
+        {
+          "typeId": "it.vedph.token-text",
+          "roleId": "base-text",
+          "name": "text",
+          "description": "Token-based text.",
+          "colorKey": "31AB54",
+          "groupKey": "text",
+          "sortKey": "r"
+        },
+        {
+          "typeId": "it.vedph.token-text-layer",
+          "roleId": "fr.it.vedph.apparatus",
+          "name": "apparatus",
+          "description": "Critical apparatus.",
+          "colorKey": "D4E0A4",
+          "groupKey": "text",
+          "sortKey": "s"
+        },
+        {
+          "typeId": "it.vedph.token-text-layer",
+          "roleId": "fr.it.vedph.orthography",
+          "name": "orthography",
+          "description": "Standard orthography.",
+          "colorKey": "E0D4A4",
+          "groupKey": "text",
+          "sortKey": "t"
+        },
+        {
+          "typeId": "it.vedph.token-text-layer",
+          "roleId": "fr.it.vedph.epigraphy.ligatures",
+          "name": "ligatures",
+          "description": "Ligatures.",
+          "colorKey": "E0C404",
+          "groupKey": "text",
+          "sortKey": "u"
+        },
+        {
+          "typeId": "it.vedph.token-text-layer",
+          "roleId": "fr.it.vedph.comment",
+          "name": "comments",
+          "description": "Comments on text.",
+          "colorKey": "F8D040",
+          "groupKey": "text",
+          "sortKey": "v"
+        },
+        {
+          "typeId": "it.vedph.token-text-layer",
+          "roleId": "fr.it.vedph.chronology",
+          "name": "chronology",
+          "description": "Chronological indications in text.",
+          "colorKey": "DDA0DD",
+          "groupKey": "text",
+          "sortKey": "w"
+        },
+        {
+          "typeId": "it.vedph.token-text-layer",
+          "roleId": "fr.it.vedph.pin-links",
+          "name": "links",
+          "description": "Pin-based links.",
+          "colorKey": "A0C0F8",
+          "groupKey": "text",
+          "sortKey": "x"
+        }
+      ]
+    },
+    {
+      "id": "formula",
+      "label": "formula",
+      "description": "The epigraphic formula facet",
+      "colorKey": "83B692",
+      "partDefinitions": [
+        {
+          "typeId": "it.vedph.epigraphy.formula-patterns",
+          "name": "patterns",
+          "description": "Formula patterns.",
+          "isRequired": true,
+          "colorKey": "83B692",
+          "groupKey": "formula",
+          "sortKey": "a"
+        },
+        {
+          "typeId": "it.vedph.external-ids",
+          "name": "external IDs",
+          "description": "External identifiers.",
+          "colorKey": "2F4F4F",
+          "groupKey": "classification",
+          "sortKey": "b"
+        },
+        {
+          "typeId": "it.vedph.metadata",
+          "name": "metadata",
+          "description": "Miscellaneous metadata.",
+          "colorKey": "8B4513",
+          "groupKey": "classification",
+          "sortKey": "c"
+        },
+        {
+          "typeId": "it.vedph.categories",
+          "name": "categories",
+          "description": "Categories.",
+          "colorKey": "98F8F8",
+          "groupKey": "classification",
+          "sortKey": "d"
+        },
+        {
+          "typeId": "it.vedph.index-keywords",
+          "name": "index keywords",
+          "description": "Keywords grouped in indexes.",
+          "colorKey": "588BBF",
+          "groupKey": "classification",
+          "sortKey": "e"
+        },
+        {
+          "typeId": "it.vedph.historical-date",
+          "name": "date",
+          "description": "Historical date.",
+          "colorKey": "F898F8",
+          "groupKey": "placement",
+          "sortKey": "f"
+        },
+        {
+          "typeId": "it.vedph.note",
+          "name": "note",
+          "description": "A free text note.",
+          "colorKey": "B0A0F8",
+          "groupKey": "general",
+          "sortKey": "g"
+        },
+        {
+          "typeId": "it.vedph.comment",
+          "name": "comment",
+          "description": "Comment.",
+          "colorKey": "B2E0AA",
+          "groupKey": "general",
+          "sortKey": "h"
+        },
+        {
+          "typeId": "it.vedph.doc-references",
+          "name": "references",
+          "description": "Documental references.",
+          "colorKey": "BEF0AA",
+          "groupKey": "references",
+          "sortKey": "i"
+        },
+        {
+          "typeId": "it.vedph.bibliography",
+          "name": "bibliography",
+          "description": "Bibliography.",
+          "colorKey": "20B2AA",
+          "groupKey": "references",
+          "sortKey": "j"
+        }
+      ]
+    }
+  ],
+  "flags": [
+    {
+      "id": 1,
+      "label": "complete",
+      "description": "The item is complete.",
+      "colorKey": "F0B880"
+    },
+    {
+      "id": 2,
+      "label": "revised",
+      "description": "The item has been revised.",
+      "colorKey": "60CF60"
+    }
+  ],
+  "index": {
+    "writer": {
+      "id": "item-index-writer.pgsql"
+    },
+    "reader": {
+      "id": "item-index-reader.pgsql"
+    }
+  },
+  "graph": {
+    "repository": {
+      "id": "graph-repository.ef-pg"
+    }
+  },
+  "browsers": [
+    {
+      "id": "it.vedph.item-browser.mongo.hierarchy"
+    }
+  ],
+  "thesauri": [
+    {
+      "id": "model-types@en",
+      "entries": [
+        {
+          "id": "it.vedph.external-ids",
+          "value": "external IDs"
+        },
+        {
+          "id": "it.vedph.metadata",
+          "value": "metadata"
+        },
+        {
+          "id": "it.vedph.categories",
+          "value": "categories"
+        },
+        {
+          "id": "it.vedph.index-keywords",
+          "value": "index keywords"
+        },
+        {
+          "id": "it.vedph.epigraphy.formula-patterns",
+          "value": "epi formula"
+        },
+        {
+          "id": "it.vedph.epigraphy.signs",
+          "value": "epi signs"
+        },
+        {
+          "id": "it.vedph.epigraphy.support",
+          "value": "epi support"
+        },
+        {
+          "id": "it.vedph.epigraphy.support-frr",
+          "value": "epi fragments"
+        },
+        {
+          "id": "it.vedph.epigraphy.technique",
+          "value": "epi techniques"
+        },
+        {
+          "id": "it.vedph.epigraphy.scripts",
+          "value": "epi scripts"
+        },
+        {
+          "id": "it.vedph.geo.asserted-toponyms",
+          "value": "toponyms"
+        },
+        {
+          "id": "it.vedph.geo.asserted-locations",
+          "value": "locations"
+        },
+        {
+          "id": "it.vedph.historical-date",
+          "value": "date"
+        },
+        {
+          "id": "it.vedph.historical-events",
+          "value": "events"
+        },
+        {
+          "id": "it.vedph.note",
+          "value": "note"
+        },
+        {
+          "id": "it.vedph.comment",
+          "value": "comment"
+        },
+        {
+          "id": "it.vedph.doc-references",
+          "value": "references"
+        },
+        {
+          "id": "it.vedph.bibliography",
+          "value": "bibliography"
+        },
+        {
+          "id": "it.vedph.token-text",
+          "value": "text"
+        },
+        {
+          "id": "it.vedph.token-text-layer",
+          "value": "text layer"
+        },
+        {
+          "id": "fr.it.vedph.apparatus",
+          "value": "apparatus fr."
+        },
+        {
+          "id": "fr.it.vedph.chronology",
+          "value": "chronology fr."
+        },
+        {
+          "id": "fr.it.vedph.comment",
+          "value": "comment fr."
+        },
+        {
+          "id": "fr.it.vedph.epigraphy.ligatures",
+          "value": "ligatures fr."
+        },
+        {
+          "id": "fr.it.vedph.orthography",
+          "value": "orthography fr."
+        },
+        {
+          "id": "fr.it.vedph.pin-links",
+          "value": "links fr."
+        }
+      ]
+    },
+    {
+      "id": "categories@en",
+      "entries": [
+        {
+          "id": "christian-383",
+          "value": "christian"
+        },
+        {
+          "id": "decree-384",
+          "value": "decree"
+        },
+        {
+          "id": "doc-357",
+          "value": "document"
+        },
+        {
+          "id": "graffiti-127",
+          "value": "graffiti"
+        },
+        {
+          "id": "honorific-69",
+          "value": "honorific"
+        },
+        {
+          "id": "instrumentum-136",
+          "value": "instrumentum"
+        },
+        {
+          "id": "funerary-92",
+          "value": "funerary"
+        },
+        {
+          "id": "dedication-88",
+          "value": "dedication"
+        },
+        {
+          "id": "building-86",
+          "value": "building"
+        },
+        {
+          "id": "defixio-76",
+          "value": "defixio"
+        },
+        {
+          "id": "milestone-102",
+          "value": "milestone"
+        },
+        {
+          "id": "seat-111",
+          "value": "seat-inscription"
+        },
+        {
+          "id": "-",
+          "value": "---"
+        }
+      ]
+    },
+    {
+      "id": "comment-categories@en",
+      "entries": [
+        {
+          "id": "p.-",
+          "value": "phonology"
+        },
+        {
+          "id": "grc.p.-",
+          "value": "phonology: Greek"
+        },
+        {
+          "id": "grc.p.itacism",
+          "value": "Greek: phonology: itacism"
+        },
+        {
+          "id": "grc.p.monophth.-",
+          "value": "Greek: phonology: monophthongisation"
+        },
+        {
+          "id": "grc.p.monophth.ai",
+          "value": "Greek: phonology: monophthongisation: AI"
+        },
+        {
+          "id": "grc.p.fric",
+          "value": "Greek: phonology: fricativisation"
+        },
+        {
+          "id": "lat.p.-",
+          "value": "phonology: Latin"
+        },
+        {
+          "id": "lat.p.fric",
+          "value": "Latin: phonology: fricativisation"
+        },
+        {
+          "id": "lat.p.qt",
+          "value": "Latin: phonology: quantity"
+        },
+        {
+          "id": "lat.p.epsilon-i",
+          "value": "Latin: phonology: epsilon=i"
+        },
+        {
+          "id": "lat.p.omicron-u",
+          "value": "Latin: phonology: omicron=u"
+        },
+        {
+          "id": "grc.dor.-",
+          "value": "Greek: Doric"
+        },
+        {
+          "id": "grc.dor.a-h",
+          "value": "Greek: Doric: A=H"
+        },
+        {
+          "id": "grc.dor.sev",
+          "value": "Greek: Doric: severior"
+        },
+        {
+          "id": "grc.dor.gen-masc-a",
+          "value": "Greek: Doric: gen-masc-a"
+        },
+        {
+          "id": "grc.dor.gen-ios",
+          "value": "Greek: Doric: gen-ios"
+        },
+        {
+          "id": "grc.dor.gen-eos",
+          "value": "Greek: Doric: gen-eos"
+        },
+        {
+          "id": "grc.dor.eu-eo",
+          "value": "Greek: Doric: eu=eo"
+        },
+        {
+          "id": "grc.dor.nom-fem-a",
+          "value": "Greek: Doric: nom-fem-a"
+        },
+        {
+          "id": "grc.dor.gen-fem-as",
+          "value": "Greek: Doric: gen-fem-as"
+        },
+        {
+          "id": "lan-con.-",
+          "value": "language-contact"
+        },
+        {
+          "id": "lan-con.grc.-",
+          "value": "language-contact: Greek"
+        },
+        {
+          "id": "lan-con.grc.trf.-",
+          "value": "language-contact: Greek: transfer"
+        },
+        {
+          "id": "lan-con.grc.trf.rom-names.-",
+          "value": "language-contact: Greek: transfer: Roman-names"
+        },
+        {
+          "id": "lan-con.grc.trf.rom-names.fem-a",
+          "value": "language-contact: Greek: transfer: Roman-names: fem-a"
+        },
+        {
+          "id": "lan-con.grc.trf.rom-names.masc-a",
+          "value": "language-contact: Greek: transfer: Roman-names: masc-a"
+        },
+        {
+          "id": "morph.-",
+          "value": "morphology"
+        },
+        {
+          "id": "morph.grc.-",
+          "value": "morphology: Greek"
+        },
+        {
+          "id": "morph.grc.rom-names-is",
+          "value": "morphology: Greek: Roman-names-is"
+        },
+        {
+          "id": "lan-con.grc.calq.-",
+          "value": "language-contact: Greek: calque"
+        },
+        {
+          "id": "lan-con.grc.trf.epi-conv.-",
+          "value": "language-contact: Greek: transfer: epigraphic-conventions"
+        },
+        {
+          "id": "lan-con.grc.trf.epi-conv.abbr",
+          "value": "language-contact: Greek: transfer: epigraphic-conventions: abbreviations"
+        },
+        {
+          "id": "lan-con.grc.transl.-",
+          "value": "language-contact: Greek: translation"
+        },
+        {
+          "id": "lan-con.grc.transl.form.-",
+          "value": "language-contact: Greek: translation: formula"
+        },
+        {
+          "id": "lan-con.grc.interf.-",
+          "value": "language-contact: Greek: interference"
+        },
+        {
+          "id": "lan-con.grc.interf.y-o",
+          "value": "language-contact: Greek: interference: Y=O"
+        },
+        {
+          "id": "lan-con.lat.-",
+          "value": "language-contact: Latin:"
+        },
+        {
+          "id": "lan-con.lat.calq.-",
+          "value": "language-contact: Latin: calque"
+        },
+        {
+          "id": "lan-con.lat.transl.-",
+          "value": "language-contact: Latin: translation"
+        },
+        {
+          "id": "lan-con.lat.transl.form.-",
+          "value": "language-contact: Latin: translation: formula"
+        },
+        {
+          "id": "lan-con.lat.interf.-",
+          "value": "language-contact: Latin: interference"
+        }
+      ]
+    },
+    {
+      "id": "decorated-count-ids@en",
+      "entries": [
+        {
+          "id": "ln",
+          "value": "lines"
+        },
+        {
+          "id": "col",
+          "value": "columns"
+        }
+      ]
+    },
+    {
+      "id": "epi-formula-pattern-languages@en",
+      "entries": [
+        {
+          "id": "grc",
+          "value": "Greek"
+        },
+        {
+          "id": "lat",
+          "value": "Latin"
+        }
+      ]
+    },
+    {
+      "id": "epi-formula-token-tags@en",
+      "entries": [
+        {
+          "id": "n",
+          "value": "noun"
+        },
+        {
+          "id": "adj",
+          "value": "adjective"
+        },
+        {
+          "id": "pron.-",
+          "value": "pronoun"
+        },
+        {
+          "id": "pron.prs",
+          "value": "pronoun: personal"
+        },
+        {
+          "id": "pron.ref",
+          "value": "pronoun: reflexive"
+        },
+        {
+          "id": "pron.dem",
+          "value": "pronoun: demonstrative"
+        },
+        {
+          "id": "pron.ind",
+          "value": "pronoun: indefinite"
+        },
+        {
+          "id": "pron.int",
+          "value": "pronoun: interrogative"
+        },
+        {
+          "id": "pron.rec",
+          "value": "pronoun: reciprocal"
+        },
+        {
+          "id": "adv.-",
+          "value": "adverb"
+        },
+        {
+          "id": "num.-",
+          "value": "number"
+        },
+        {
+          "id": "num.s",
+          "value": "number: singular"
+        },
+        {
+          "id": "num.p",
+          "value": "number: plural"
+        },
+        {
+          "id": "case.-",
+          "value": "case"
+        },
+        {
+          "id": "case.n",
+          "value": "case: nominative"
+        },
+        {
+          "id": "case.g",
+          "value": "case: genitive"
+        },
+        {
+          "id": "case.d",
+          "value": "case: dative"
+        },
+        {
+          "id": "case.a",
+          "value": "case: accusative"
+        },
+        {
+          "id": "case.v",
+          "value": "case: vocative"
+        },
+        {
+          "id": "gend.-",
+          "value": "gender"
+        },
+        {
+          "id": "gend.f",
+          "value": "gender: feminine"
+        },
+        {
+          "id": "gend.m",
+          "value": "gender: masculine"
+        },
+        {
+          "id": "gend.n",
+          "value": " gender: neuter"
+        },
+        {
+          "id": "v.-",
+          "value": "verb"
+        },
+        {
+          "id": "pers.-",
+          "value": "person"
+        },
+        {
+          "id": "pers.1",
+          "value": "person: 1"
+        },
+        {
+          "id": "pers.2",
+          "value": "person: 2"
+        },
+        {
+          "id": "pers.3",
+          "value": "person: 3"
+        },
+        {
+          "id": "mood.-",
+          "value": "mood"
+        },
+        {
+          "id": "mood.ind",
+          "value": "mood: indicative"
+        },
+        {
+          "id": "mood.sub",
+          "value": "mood: subjunctive"
+        },
+        {
+          "id": "mood.opt",
+          "value": "mood: optative"
+        },
+        {
+          "id": "mood.impt",
+          "value": "mood: imperative"
+        },
+        {
+          "id": "v-form.-",
+          "value": "verb form:"
+        },
+        {
+          "id": " v-form.inf",
+          "value": "verb form: infinitive"
+        },
+        {
+          "id": " v-form.part",
+          "value": "verb form: participle"
+        },
+        {
+          "id": " v-form.fin",
+          "value": "verb form: finite"
+        },
+        {
+          "id": "voice.-",
+          "value": "voice"
+        },
+        {
+          "id": "voice.act",
+          "value": "voice: active"
+        },
+        {
+          "id": "voice.mid",
+          "value": "voice: middle"
+        },
+        {
+          "id": "voice.psv",
+          "value": "voice: passive"
+        },
+        {
+          "id": "tense.-",
+          "value": "tense"
+        },
+        {
+          "id": "tense.pres",
+          "value": "tense: present"
+        },
+        {
+          "id": "tense.past",
+          "value": "tense: past"
+        },
+        {
+          "id": "tense.fut",
+          "value": "tense: future"
+        },
+        {
+          "id": "asp.-",
+          "value": "aspect"
+        },
+        {
+          "id": "asp.aor",
+          "value": "aspect: aoristic"
+        },
+        {
+          "id": "asp.impf",
+          "value": "aspect: imperfective"
+        },
+        {
+          "id": "asp.pf",
+          "value": "aspect: perfect"
+        }
+      ]
+    },
+    {
+      "id": "epi-ligature-types@en",
+      "entries": [
+        {
+          "id": "joint",
+          "value": "joint"
+        },
+        {
+          "id": "inversion",
+          "value": "inversion"
+        },
+        {
+          "id": "overlap",
+          "value": "overlap"
+        },
+        {
+          "id": "replacement",
+          "value": "replacement"
+        },
+        {
+          "id": "graft",
+          "value": "graft"
+        },
+        {
+          "id": "inclusion",
+          "value": "inclusion"
+        },
+        {
+          "id": "connection",
+          "value": "connection"
+        }
+      ]
+    },
+    {
+      "id": "epi-signs-features@en",
+      "entries": [
+        {
+          "id": "a",
+          "value": "alpha"
+        },
+        {
+          "id": "b",
+          "value": "beta"
+        },
+        {
+          "id": "g",
+          "value": "gamma"
+        }
+      ]
+    },
+    {
+      "id": "epi-support-count-types@en",
+      "entries": [
+        {
+          "id": "rows",
+          "value": "rows"
+        },
+        {
+          "id": "cols",
+          "value": "columns"
+        }
+      ]
+    },
+    {
+      "id": "epi-support-features@en",
+      "entries": [
+        {
+          "id": "in-situ",
+          "value": "in situ"
+        },
+        {
+          "id": "indoor",
+          "value": "indoor"
+        },
+        {
+          "id": "damnatio",
+          "value": "damnatio"
+        }
+      ]
+    },
+    {
+      "id": "epi-support-functions@en",
+      "entries": [
+        {
+          "id": "-",
+          "value": "---"
+        },
+        {
+          "id": "home",
+          "value": "home"
+        },
+        {
+          "id": "church",
+          "value": "church"
+        },
+        {
+          "id": "cloister",
+          "value": "cloister"
+        },
+        {
+          "id": "condominium",
+          "value": "condominium"
+        },
+        {
+          "id": "colannade",
+          "value": "colonnade"
+        },
+        {
+          "id": "convent",
+          "value": "convent"
+        },
+        {
+          "id": "warehouse",
+          "value": "warehouse"
+        },
+        {
+          "id": "palace",
+          "value": "palace"
+        },
+        {
+          "id": "well",
+          "value": "well"
+        },
+        {
+          "id": "prison",
+          "value": "prison"
+        },
+        {
+          "id": "street",
+          "value": "street"
+        }
+      ]
+    },
+    {
+      "id": "epi-support-materials@en",
+      "entries": [
+        {
+          "id": "limestone-66",
+          "value": "limestone"
+        },
+        {
+          "id": "volcanic-98",
+          "value": "volcanic"
+        },
+        {
+          "id": "marble-48",
+          "value": "marble"
+        },
+        {
+          "id": "-",
+          "value": "---"
+        }
+      ]
+    },
+    {
+      "id": "epi-support-object-types@en",
+      "entries": [
+        {
+          "id": "block-189",
+          "value": "block"
+        },
+        {
+          "id": "statue-base-57",
+          "value": "statue-base"
+        },
+        {
+          "id": "slab-260",
+          "value": "slab"
+        },
+        {
+          "id": "urn-78",
+          "value": "urn"
+        },
+        {
+          "id": "altar-30",
+          "value": "slab"
+        },
+        {
+          "id": "curse-tablet-266",
+          "value": "curse-tablet"
+        },
+        {
+          "id": "milestone-89",
+          "value": "milestone"
+        },
+        {
+          "id": "plaque-1483",
+          "value": "plaque"
+        },
+        {
+          "id": "aedicula-1201",
+          "value": "aedicula"
+        },
+        {
+          "id": "column-100",
+          "value": "column"
+        },
+        {
+          "id": "wall-416",
+          "value": "wall"
+        },
+        {
+          "id": "-",
+          "value": "---"
+        }
+      ]
+    },
+    {
+      "id": "epi-support-states@en",
+      "entries": [
+        {
+          "id": "intact",
+          "value": "intact"
+        },
+        {
+          "id": "damaged",
+          "value": "damaged"
+        },
+        {
+          "id": "fr",
+          "value": "fragmentary"
+        }
+      ]
+    },
+    {
+      "id": "epi-support-text-area-features@en",
+      "entries": [
+        {
+          "id": "a",
+          "value": "alpha"
+        },
+        {
+          "id": "b",
+          "value": "beta"
+        }
+      ]
+    },
+    {
+      "id": "epi-support-text-area-frame-types@en",
+      "entries": [
+        {
+          "id": "square",
+          "value": "square"
+        },
+        {
+          "id": "rectangle",
+          "value": "rectangle"
+        }
+      ]
+    },
+    {
+      "id": "epi-support-text-area-layouts@en",
+      "entries": [
+        {
+          "id": "full-page",
+          "value": "full page"
+        },
+        {
+          "id": "columns",
+          "value": "columns"
+        },
+        {
+          "id": "sparse",
+          "value": "sparse lines"
+        }
+      ]
+    },
+    {
+      "id": "epi-support-text-area-types@en",
+      "entries": [
+        {
+          "id": "np",
+          "value": "campo"
+        },
+        {
+          "id": "np-open",
+          "value": "campo aperto"
+        },
+        {
+          "id": "np-overflow",
+          "value": "campo di ripiego"
+        },
+        {
+          "id": "np-natural",
+          "value": "campo rupestre"
+        },
+        {
+          "id": "p",
+          "value": "specchio"
+        },
+        {
+          "id": "p-supplement",
+          "value": "specchio di corredo"
+        },
+        {
+          "id": "p-added",
+          "value": "specchio aggiunto"
+        },
+        {
+          "id": "p-natural",
+          "value": "specchio rupestre"
+        }
+      ]
+    },
+    {
+      "id": "epi-support-types@en",
+      "entries": [
+        {
+          "id": "wall",
+          "value": "wall"
+        },
+        {
+          "id": "column",
+          "value": "column"
+        },
+        {
+          "id": "altar",
+          "value": "altar"
+        },
+        {
+          "id": "-",
+          "value": "---"
+        }
+      ]
+    },
+    {
+      "id": "epi-technique-groove-types@en",
+      "entries": [
+        {
+          "id": "v-shaped",
+          "value": "V-shaped"
+        },
+        {
+          "id": "u-shaped",
+          "value": "U-shaped"
+        }
+      ]
+    },
+    {
+      "id": "epi-technique-tools@en",
+      "entries": [
+        {
+          "id": "chisel",
+          "value": "chisel"
+        },
+        {
+          "id": "ink",
+          "value": "ink"
+        },
+        {
+          "id": "saw",
+          "value": "saw"
+        }
+      ]
+    },
+    {
+      "id": "epi-technique-types@en",
+      "entries": [
+        {
+          "id": "drawing",
+          "value": "drawing"
+        },
+        {
+          "id": "incision",
+          "value": "incision"
+        },
+        {
+          "id": "engraving",
+          "value": "engraving"
+        }
+      ]
+    },
+    {
+      "id": "epi-script-casings@en",
+      "entries": [
+        {
+          "id": "-",
+          "value": "-"
+        },
+        {
+          "id": "upper",
+          "value": "uppercase"
+        },
+        {
+          "id": "lower",
+          "value": "lowercase"
+        },
+        {
+          "id": "lower-upper",
+          "value": "lowercase/uppercase"
+        }
+      ]
+    },
+    {
+      "id": "epi-script-features@en",
+      "entries": [
+        {
+          "id": "abbr",
+          "value": "abbreviations"
+        },
+        {
+          "id": "punct",
+          "value": "punctuation"
+        },
+        {
+          "id": "enclosed",
+          "value": "enclosed letters"
+        },
+        {
+          "id": "ligatures",
+          "value": "ligatures"
+        }
+      ]
+    },
+    {
+      "id": "epi-scripts@en",
+      "entries": [
+        {
+          "id": "gothic",
+          "value": "Gothic"
+        },
+        {
+          "id": "merchant",
+          "value": "merchant"
+        }
+      ]
+    },
+    {
+      "id": "epi-script-systems@en",
+      "entries": [
+        {
+          "id": "-",
+          "value": "---"
+        },
+        {
+          "id": "latn",
+          "value": "Latin"
+        },
+        {
+          "id": "grek",
+          "value": "Greek"
+        }
+      ]
+    },
+    {
+      "id": "epi-writing-techniques@en",
+      "entries": [
+        {
+          "id": "-",
+          "value": "---"
+        },
+        {
+          "id": "charcoal",
+          "value": "charcoal"
+        },
+        {
+          "id": "candlesmoke",
+          "value": "candlesmoke"
+        },
+        {
+          "id": "graffiti",
+          "value": "graffiti"
+        },
+        {
+          "id": "graphite",
+          "value": "graphite"
+        },
+        {
+          "id": "ink",
+          "value": "ink"
+        },
+        {
+          "id": "punch",
+          "value": "punch"
+        },
+        {
+          "id": "paint",
+          "value": "paint"
+        }
+      ]
+    },
+    {
+      "id": "languages@en",
+      "entries": [
+        {
+          "id": "eng",
+          "value": "English"
+        },
+        {
+          "id": "fre",
+          "value": "French"
+        },
+        {
+          "id": "deu",
+          "value": "German"
+        },
+        {
+          "id": "grc",
+          "value": "Ancient Greek"
+        },
+        {
+          "id": "gre",
+          "value": "Modern Greek"
+        },
+        {
+          "id": "ita",
+          "value": "Italian"
+        },
+        {
+          "id": "lat",
+          "value": "Latin"
+        },
+        {
+          "id": "spa",
+          "value": "Spanish"
+        }
+      ]
+    },
+    {
+      "id": "name-piece-types@en",
+      "entries": [
+        {
+          "id": "first",
+          "value": "first"
+        },
+        {
+          "id": "last",
+          "value": "last"
+        }
+      ]
+    },
+    {
+      "id": "name-languages@en",
+      "targetId": "languages"
+    },
+    {
+      "id": "bibliography-languages@en",
+      "targetId": "languages"
+    },
+    {
+      "id": "bibliography-types@en",
+      "entries": [
+        {
+          "id": "book",
+          "value": "book"
+        },
+        {
+          "id": "article-j",
+          "value": "journal article"
+        },
+        {
+          "id": "article-b",
+          "value": "book article"
+        },
+        {
+          "id": "article-p",
+          "value": "proceedings article"
+        },
+        {
+          "id": "review",
+          "value": "review"
+        },
+        {
+          "id": "ebook",
+          "value": "e-book"
+        },
+        {
+          "id": "site",
+          "value": "web site"
+        },
+        {
+          "id": "magazine",
+          "value": "magazine"
+        },
+        {
+          "id": "newspaper",
+          "value": "newspaper"
+        },
+        {
+          "id": "tweet",
+          "value": "tweet"
+        }
+      ]
+    },
+    {
+      "id": "bibliography-author-roles@en",
+      "entries": [
+        {
+          "id": "ed",
+          "value": "editor"
+        },
+        {
+          "id": "tr",
+          "value": "translator"
+        },
+        {
+          "id": "org",
+          "value": "organization"
+        }
+      ]
+    },
+    {
+      "id": "chronology-tags@en",
+      "entries": [
+        {
+          "id": "bat",
+          "value": "battle"
+        },
+        {
+          "id": "prst",
+          "value": "priesthood"
+        },
+        {
+          "id": "cos",
+          "value": "consulship"
+        }
+      ]
+    },
+    {
+      "id": "event-types@en",
+      "entries": [
+        {
+          "id": "person.birth",
+          "value": "nascita"
+        },
+        {
+          "id": "person.family",
+          "value": "famiglia"
+        },
+        {
+          "id": "person.death",
+          "value": "morte"
+        },
+        {
+          "id": "person.marriage",
+          "value": "matrimonio"
+        },
+        {
+          "id": "person.job",
+          "value": "professione"
+        },
+        {
+          "id": "person.title",
+          "value": "titolo"
+        },
+        {
+          "id": "person.appointment",
+          "value": "nomina"
+        },
+        {
+          "id": "person.group",
+          "value": "gruppo"
+        },
+        {
+          "id": "person.meeting",
+          "value": "incontro"
+        },
+        {
+          "id": "person.travel",
+          "value": "viaggio"
+        },
+        {
+          "id": "person.participation",
+          "value": "partecipazione"
+        },
+        {
+          "id": "person.documented",
+          "value": "attestazione"
+        },
+        {
+          "id": "person.send",
+          "value": "invio"
+        },
+        {
+          "id": "person.reception",
+          "value": "ricezione"
+        },
+        {
+          "id": "person.deliver",
+          "value": "consegna"
+        },
+        {
+          "id": "person.transcription",
+          "value": "trascrizione"
+        },
+        {
+          "id": "person.collection",
+          "value": "raccolta"
+        },
+        {
+          "id": "person.annotation",
+          "value": "postilla"
+        },
+        {
+          "id": "person.writing",
+          "value": "stesura"
+        },
+        {
+          "id": "person.commission",
+          "value": "commissione"
+        },
+        {
+          "id": "person.commissioned",
+          "value": "esecuzione su commissione"
+        },
+        {
+          "id": "person.dedication",
+          "value": "dedica"
+        },
+        {
+          "id": "person.dedicated",
+          "value": "ricezione di dedica"
+        },
+        {
+          "id": "person.possession",
+          "value": "possesso"
+        },
+        {
+          "id": "person.borrowing",
+          "value": "prende in prestito"
+        },
+        {
+          "id": "person.lending",
+          "value": "presta"
+        },
+        {
+          "id": "person.returning",
+          "value": "restituisce"
+        },
+        {
+          "id": "person.obtain-restitution",
+          "value": "ottiene restituzione"
+        },
+        {
+          "id": "person.buying",
+          "value": "acquista"
+        },
+        {
+          "id": "person.selling",
+          "value": "vende"
+        },
+        {
+          "id": "text.send",
+          "value": "invio"
+        },
+        {
+          "id": "text.reception",
+          "value": "ricezione"
+        },
+        {
+          "id": "text.deliver",
+          "value": "consegna"
+        },
+        {
+          "id": "text.transcription",
+          "value": "trascrizione"
+        },
+        {
+          "id": "text.writing",
+          "value": "stesura"
+        },
+        {
+          "id": "text.collection",
+          "value": "raccolta"
+        },
+        {
+          "id": "manuscript.send",
+          "value": "invio"
+        },
+        {
+          "id": "manuscript.reception",
+          "value": "ricezione"
+        },
+        {
+          "id": "manuscript.deliver",
+          "value": "consegna"
+        },
+        {
+          "id": "witness",
+          "value": "testimone"
+        },
+        {
+          "id": "manuscript.editing",
+          "value": "editing"
+        },
+        {
+          "id": "manuscript.commission",
+          "value": "commissione"
+        },
+        {
+          "id": "manuscript.dedication",
+          "value": "dedica"
+        },
+        {
+          "id": "manuscript.possession",
+          "value": "possesso"
+        },
+        {
+          "id": "manuscript.lend",
+          "value": "prestito"
+        },
+        {
+          "id": "manuscript.return",
+          "value": "restituzione"
+        },
+        {
+          "id": "manuscript.buy",
+          "value": "acquisto"
+        },
+        {
+          "id": "manuscript.restore",
+          "value": "restauro"
+        }
+      ]
+    },
+    {
+      "id": "event-relations@en",
+      "entries": [
+        {
+          "id": "person.birth.mother",
+          "value": "madre"
+        },
+        {
+          "id": "person.birth.father",
+          "value": "padre"
+        },
+        {
+          "id": "person.family.son",
+          "value": "figlio"
+        },
+        {
+          "id": "person.family.daughter",
+          "value": "figlia"
+        },
+        {
+          "id": "person.family.mother",
+          "value": "madre"
+        },
+        {
+          "id": "person.family.father",
+          "value": "padre"
+        },
+        {
+          "id": "person.family.brother",
+          "value": "fratello"
+        },
+        {
+          "id": "person.family.sister",
+          "value": "sorella"
+        },
+        {
+          "id": "person.marriage.husband",
+          "value": "marito"
+        },
+        {
+          "id": "person.marriage.wife",
+          "value": "moglie"
+        },
+        {
+          "id": "person.job.pope",
+          "value": "papa"
+        },
+        {
+          "id": "person.job.cardinal",
+          "value": "cardinal"
+        },
+        {
+          "id": "person.job.bishop",
+          "value": "vescovo"
+        },
+        {
+          "id": "person.job.friar",
+          "value": "frate"
+        },
+        {
+          "id": "person.job.prior",
+          "value": "priore"
+        },
+        {
+          "id": "person.job.canon",
+          "value": "canonico"
+        },
+        {
+          "id": "person.job.king",
+          "value": "sovrano"
+        },
+        {
+          "id": "person.job.politician",
+          "value": "uomo politico"
+        },
+        {
+          "id": "person.job.teacher",
+          "value": "maestro"
+        },
+        {
+          "id": "person.job.lecturer",
+          "value": "lettore"
+        },
+        {
+          "id": "person.job.jurist",
+          "value": "giurista"
+        },
+        {
+          "id": "person.job.diplomatic",
+          "value": "diplomatico"
+        },
+        {
+          "id": "person.job.notary",
+          "value": "notaio"
+        },
+        {
+          "id": "person.job.military",
+          "value": "uomo d'armi"
+        },
+        {
+          "id": "person.job.scribe",
+          "value": "copista"
+        },
+        {
+          "id": "person.job.artist",
+          "value": "artista"
+        },
+        {
+          "id": "person.job.musician",
+          "value": "musico"
+        },
+        {
+          "id": "person.job.apprentice",
+          "value": "apprendista"
+        },
+        {
+          "id": "person.job.counsellor",
+          "value": "consigliere"
+        },
+        {
+          "id": "person.job.chancellor",
+          "value": "cancelliere"
+        },
+        {
+          "id": "person.job.secretary",
+          "value": "segretario"
+        },
+        {
+          "id": "person.job.merchant",
+          "value": "mercante"
+        },
+        {
+          "id": "person.job.artisan",
+          "value": "artigiano"
+        },
+        {
+          "id": "person.job.servant",
+          "value": "servo"
+        },
+        {
+          "id": "person.job.emperor",
+          "value": "imperatore"
+        },
+        {
+          "id": "person.job.physician",
+          "value": "medico"
+        },
+        {
+          "id": "person.job.duke",
+          "value": "duca"
+        },
+        {
+          "id": "person.job.earl",
+          "value": "conte"
+        },
+        {
+          "id": "person.job.prince",
+          "value": "principe"
+        },
+        {
+          "id": "person.job.teacher-of",
+          "value": "maestro di"
+        },
+        {
+          "id": "person.job.at-the-service-of",
+          "value": "a servizio di"
+        },
+        {
+          "id": "person.job.protector-of",
+          "value": "protettore di"
+        },
+        {
+          "id": "person.group.member-of",
+          "value": "membro di"
+        },
+        {
+          "id": "person.meeting.met",
+          "value": "persona incontrata"
+        },
+        {
+          "id": "person.meeting.spectator",
+          "value": "spettatore"
+        },
+        {
+          "id": "person.travel.participant",
+          "value": "partecipante"
+        },
+        {
+          "id": "person.participation.participant",
+          "value": "partecipante"
+        },
+        {
+          "id": "person.documented.participant",
+          "value": "partecipante"
+        },
+        {
+          "id": "person.send.sent",
+          "value": "oggetto inviato"
+        },
+        {
+          "id": "person.send.recipient",
+          "value": "destinatario"
+        },
+        {
+          "id": "person.send.messenger",
+          "value": "latore"
+        },
+        {
+          "id": "person.reception.received",
+          "value": "oggetto ricevuto"
+        },
+        {
+          "id": "person.reception.sender",
+          "value": "mittente"
+        },
+        {
+          "id": "person.reception.messenger",
+          "value": "latore"
+        },
+        {
+          "id": "person.deliver.delivered",
+          "value": "oggetto consegnato"
+        },
+        {
+          "id": "person.deliver.sender",
+          "value": "mittente"
+        },
+        {
+          "id": "person.deliver.recipient",
+          "value": "destinatario"
+        },
+        {
+          "id": "person.transcription.copy",
+          "value": "copia"
+        },
+        {
+          "id": "person.transcription.text",
+          "value": "testo trascritto"
+        },
+        {
+          "id": "person.collection.copy",
+          "value": "manoscritto"
+        },
+        {
+          "id": "person.collection.text",
+          "value": "testo raccolto"
+        },
+        {
+          "id": "person.annotation.annotation",
+          "value": "postilla"
+        },
+        {
+          "id": "person.annotation.ms",
+          "value": "manoscritto postillato"
+        },
+        {
+          "id": "person.annotation.text",
+          "value": "testo postillato"
+        },
+        {
+          "id": "person.writing.text",
+          "value": "testo"
+        },
+        {
+          "id": "person.commission.manuscript",
+          "value": "manoscritto"
+        },
+        {
+          "id": "person.commission.maker",
+          "value": "esecutore"
+        },
+        {
+          "id": "person.commissioned.manuscript",
+          "value": "manoscritto"
+        },
+        {
+          "id": "person.commissioned.client",
+          "value": "committente"
+        },
+        {
+          "id": "person.dedication.manuscript",
+          "value": "manoscritto"
+        },
+        {
+          "id": "person.dedication.recipient",
+          "value": "dedicatario"
+        },
+        {
+          "id": "person.dedicated.manuscript",
+          "value": "manoscritto"
+        },
+        {
+          "id": "person.dedicated.maker",
+          "value": "dedicante"
+        },
+        {
+          "id": "person.possession.manuscript",
+          "value": "manoscritto"
+        },
+        {
+          "id": "person.possession.note",
+          "value": "nota di possesso"
+        },
+        {
+          "id": "person.borrowing.manuscript",
+          "value": "manoscritto"
+        },
+        {
+          "id": "person.borrowing.lender",
+          "value": "presta"
+        },
+        {
+          "id": "person.lending.manuscript",
+          "value": "manoscritto"
+        },
+        {
+          "id": "person.lending.borrower",
+          "value": "prende in prestito"
+        },
+        {
+          "id": "person.returning.manuscript",
+          "value": "manoscritto"
+        },
+        {
+          "id": "person.returning.obtain-restitution",
+          "value": "ottiene restituzione"
+        },
+        {
+          "id": "person.obtain-restitution.manuscript",
+          "value": "manoscritto"
+        },
+        {
+          "id": "person.obtain-restitution.returning",
+          "value": "restituisce"
+        },
+        {
+          "id": "person.buying.manuscript",
+          "value": "manoscritto"
+        },
+        {
+          "id": "person.buying.seller",
+          "value": "venditore"
+        },
+        {
+          "id": "person.selling.manuscript",
+          "value": "manoscritto"
+        },
+        {
+          "id": "person.selling.buyer",
+          "value": "acquirente"
+        },
+        {
+          "id": "text.send.sender",
+          "value": "mittente"
+        },
+        {
+          "id": "text.send.recipient",
+          "value": "destinatario"
+        },
+        {
+          "id": "text.send.messenger",
+          "value": "latore"
+        },
+        {
+          "id": "text.reception.sender",
+          "value": "mittente"
+        },
+        {
+          "id": "text.reception.recipient",
+          "value": "destinatario"
+        },
+        {
+          "id": "text.reception.messenger",
+          "value": "latore"
+        },
+        {
+          "id": "text.deliver.sender",
+          "value": "mittente"
+        },
+        {
+          "id": "text.deliver.recipient",
+          "value": "destinatario"
+        },
+        {
+          "id": "text.deliver.messenger",
+          "value": "latore"
+        },
+        {
+          "id": "text.transcription.copy",
+          "value": "copia"
+        },
+        {
+          "id": "text.transcription.transcriber",
+          "value": "trascrittore"
+        },
+        {
+          "id": "text.writing.author",
+          "value": "autore"
+        },
+        {
+          "id": "text.collection.collector",
+          "value": "raccolta"
+        },
+        {
+          "id": "manuscript.send.sender",
+          "value": "mittente"
+        },
+        {
+          "id": "manuscript.send.recipient",
+          "value": "destinatario"
+        },
+        {
+          "id": "manuscript.send.messenger",
+          "value": "latore"
+        },
+        {
+          "id": "manuscript.reception.sender",
+          "value": "mittente"
+        },
+        {
+          "id": "manuscript.reception.recipient",
+          "value": "destinatario"
+        },
+        {
+          "id": "manuscript.reception.messenger",
+          "value": "latore"
+        },
+        {
+          "id": "manuscript.deliver.sender",
+          "value": "mittente"
+        },
+        {
+          "id": "manuscript.deliver.recipient",
+          "value": "destinatario"
+        },
+        {
+          "id": "manuscript.deliver.messenger",
+          "value": "latore"
+        },
+        {
+          "id": "manuscript.editing.maker",
+          "value": "eseguito da"
+        },
+        {
+          "id": "manuscript.editing.eid",
+          "value": "eid edit"
+        },
+        {
+          "id": "manuscript.commission.client",
+          "value": "committente"
+        },
+        {
+          "id": "manuscript.commission.maker",
+          "value": "esecutore"
+        },
+        {
+          "id": "manuscript.dedication.maker",
+          "value": "dedicante"
+        },
+        {
+          "id": "manuscript.dedication.recipient",
+          "value": "dedicatario"
+        },
+        {
+          "id": "manuscript.possession.owner",
+          "value": "possessore"
+        },
+        {
+          "id": "manuscript.possession.note",
+          "value": "nota di possesso"
+        },
+        {
+          "id": "manuscript.lend.borrower",
+          "value": "prende in prestito"
+        },
+        {
+          "id": "manuscript.lend.lender",
+          "value": "presta"
+        },
+        {
+          "id": "manuscript.return.returned",
+          "value": "restituisce"
+        },
+        {
+          "id": "manuscript.return.return-to",
+          "value": "ottiene restituzione"
+        },
+        {
+          "id": "manuscript.buy.buyer",
+          "value": "acquirente"
+        },
+        {
+          "id": "manuscript.buy.seller",
+          "value": "venditore"
+        },
+        {
+          "id": "manuscript.restore.restorer",
+          "value": "restauratore"
+        }
+      ]
+    },
+    {
+      "id": "geo-name-languages@en",
+      "entries": [
+        {
+          "id": "eng",
+          "value": "English"
+        },
+        {
+          "id": "grc",
+          "value": "Greek"
+        },
+        {
+          "id": "lat",
+          "value": "Latin"
+        }
+      ]
+    },
+    {
+      "id": "geo-name-piece-types@en",
+      "entries": [
+        {
+          "id": "cnt*",
+          "value": "continent"
+        },
+        {
+          "id": "cnt.europe",
+          "value": "Europe"
+        },
+        {
+          "id": "cnt.amr-n",
+          "value": "North America"
+        },
+        {
+          "id": "cnt.amr-s",
+          "value": "South America"
+        },
+        {
+          "id": "cnt.afr",
+          "value": "Africa"
+        },
+        {
+          "id": "cnt.asi",
+          "value": "Asia"
+        },
+        {
+          "id": "cnt.aus",
+          "value": "Australia"
+        },
+        {
+          "id": "cnt.ant",
+          "value": "Antarctica"
+        },
+        {
+          "id": "country*",
+          "value": "country"
+        },
+        {
+          "id": "region*",
+          "value": "region"
+        },
+        {
+          "id": "_order",
+          "value": "cnt country region"
+        }
+      ]
+    },
+    {
+      "id": "orthography-tags@en",
+      "entries": [
+        {
+          "id": "v",
+          "value": "vocoids"
+        },
+        {
+          "id": "v.iotacism",
+          "value": "vocoids: iotacism"
+        },
+        {
+          "id": "v.monop",
+          "value": "vocoids: monophthongization"
+        },
+        {
+          "id": "c",
+          "value": "contoids"
+        },
+        {
+          "id": "c.pls",
+          "value": "contoids: plosives"
+        },
+        {
+          "id": "c.liq",
+          "value": "contoids: liquids"
+        },
+        {
+          "id": "c.liq",
+          "value": "contoids: nasals"
+        },
+        {
+          "id": "c.fri",
+          "value": "contoids: fricatives"
+        }
+      ]
+    },
+    {
+      "id": "physical-size-units@en",
+      "entries": [
+        {
+          "id": "cm",
+          "value": "cm"
+        },
+        {
+          "id": "mt",
+          "value": "mt"
+        },
+        {
+          "id": "mm",
+          "value": "mm"
+        }
+      ]
+    },
+    {
+      "id": "pin-link-settings@en",
+      "entries": [
+        {
+          "id": "switch-mode",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "id": "apparatus-tags@en",
+      "entries": [
+        {
+          "id": "margin",
+          "value": "margin"
+        },
+        {
+          "id": "inter",
+          "value": "interlinear"
+        }
+      ]
+    },
+    {
+      "id": "apparatus-witnesses.verg-eclo@en",
+      "entries": [
+        {
+          "id": "w1",
+          "value": "Bernensis 172 cum Parisino lat. 7929, olim Floriacensis, saec. IX. [MO B. 12, saec. IX m.]"
+        },
+        {
+          "id": "w2",
+          "value": "correctores vel variae lectiones fere eiusdem aetatis"
+        },
+        {
+          "id": "w3",
+          "value": "Bernensis 165, olim Turonensis [MO B. 10, saec. IX 1/4]"
+        },
+        {
+          "id": "w4",
+          "value": "correctores vel variae lectiones fere eiusdem aetatis"
+        },
+        {
+          "id": "w5",
+          "value": "Bernensis 184 [MO B.13: saec. IX-X]"
+        },
+        {
+          "id": "w6",
+          "value": "correctores vel variae lectiones fere eiusdem aetatis"
+        },
+        {
+          "id": "w7",
+          "value": "Bernensis 255 + 239, in Gallia septentrionali oriundus [MO B. 14, saec. IX 2/3]"
+        },
+        {
+          "id": "w8",
+          "value": "Bernensis 167, origine Autissiodorensis olim creditus (desunt Aen. 12.452-579; 772-952) [MO B.11: saec. IX�]"
+        },
+        {
+          "id": "w9",
+          "value": "Oxoniensis Bodl. Auct. F. 2.8, ante annum fere 850 Parisiis exaratus in coenobio S. Germani [MO B. 155, saec. IX�]"
+        },
+        {
+          "id": "w10",
+          "value": "Valentianensis 407 (389), olim S. Amandi Elnonensis sive in Pabula [MO B.231: saec IX�]"
+        }
+      ]
+    },
+    {
+      "id": "apparatus-authors.verg-eclo@en",
+      "entries": [
+        {
+          "id": "author1",
+          "value": "Aldhelmus (saec. VII), Opera , ed. R. Ehwald, Berolini 1913-1919."
+        },
+        {
+          "id": "author2",
+          "value": "Anthologia latina (codex Salmasianus saec. VIII), ed. A. Riese, Lipsiae 1894-1906"
+        },
+        {
+          "id": "author3",
+          "value": "Ars anonyma bernensis = GLK VIII (1870), pp. 62-142."
+        },
+        {
+          "id": "author4",
+          "value": "Arusianus Messius (saec. IV ex.), Opus grammaticum sc. Exempla elocutionum ex Vergilio Sallustio Terentio Cicerone digesta per litteras alphabeti = GLK VII (1880), pp. 449-514."
+        },
+        {
+          "id": "author5",
+          "value": "Beda Presbyterus (VII saec.), Liber de arte metrica et de orthographia = GLK VII (1880), pp. 217-294."
+        },
+        {
+          "id": "author6",
+          "value": "Brevis expositio Vergilii georgicorum, ed. H. Hagen, Lipsiae 1902, pp. 193-320."
+        },
+        {
+          "id": "author7",
+          "value": "Flavius Sosipater Charisius (saec. IV ex.), Artis grammaticae libri V = GLK I (1857), pp. 1-296."
+        },
+        {
+          "id": "author8",
+          "value": "Cledonius (saec. V), Ars grammatica = GLK V (1868), pp. 9-79."
+        },
+        {
+          "id": "author9",
+          "value": "Commentum einsidlense in Donati artem (minorem et maiorem) = GLK VIII (1870), pp. 202-274."
+        },
+        {
+          "id": "author10",
+          "value": "Marci Annaei Lucani commenta Bernensia, ed. H. Usener, Lipsiae 1869."
+        }
+      ]
+    }
+  ],
+  "seed": {
+    "options": {
+      "seed": 1,
+      "users": [ "zeus" ],
+      "partRoles": [],
+      "fragmentRoles": []
+    },
+    "partSeeders": [
+      {
+        "id": "seed.it.vedph.metadata"
+      },
+      {
+        "id": "seed.it.vedph.categories",
+        "options": {
+          "maxCategoriesPerItem": 3,
+          "categories": [
+            "language.phonology",
+            "language.morphology",
+            "language.syntax",
+            "literature",
+            "geography"
+          ]
+        }
+      },
+      {
+        "id": "seed.it.vedph.historical-date"
+      },
+      {
+        "id": "seed.it.vedph.chronotopes"
+      },
+      {
+        "id": "seed.it.vedph.pin-links"
+      },
+      {
+        "id": "seed.it.vedph.historical-events"
+      },
+      {
+        "id": "seed.it.vedph.keywords",
+        "options": {
+          "languages": [
+            "eng",
+            "deu",
+            "ita",
+            "fra",
+            "spa"
+          ]
+        }
+      },
+      {
+        "id": "seed.it.vedph.index-keywords",
+        "options": {
+          "indexIds": [
+            "persons",
+            "places"
+          ],
+          "languages": [
+            "eng",
+            "deu",
+            "ita",
+            "fra",
+            "spa"
+          ]
+        }
+      },
+      {
+        "id": "seed.it.vedph.doc-references"
+      },
+      {
+        "id": "seed.it.vedph.bibliography",
+        "options": {
+          "authors": [
+            "Doe,Jane",
+            "Doherty,Charles",
+            "Orwell,William",
+            "Sampson,James",
+            "Voss,Francis"
+          ],
+          "journals": [
+            "AJPh",
+            "CJ",
+            "CPh",
+            "CQ",
+            "IF"
+          ]
+        }
+      },
+      {
+        "id": "seed.it.vedph.external-ids"
+      },
+      {
+        "id": "seed.it.vedph.names"
+      },
+      {
+        "id": "seed.it.vedph.note",
+        "options": {
+          "tags": [
+            "language",
+            "history",
+            "geography"
+          ]
+        }
+      },
+      {
+        "id": "seed.it.vedph.comment",
+        "options": {
+          "languages": [ "eng", "ita" ],
+          "categories": [ "language.phonology", "language.syntax", "history" ]
+        }
+      },
+      {
+        "id": "seed.it.vedph.epigraphy.formula-patterns"
+      },
+      {
+        "id": "seed.it.vedph.epigraphy.signs"
+      },
+      {
+        "id": "seed.it.vedph.epigraphy.support"
+      },
+      {
+        "id": "seed.it.vedph.epigraphy.support-frr"
+      },
+      {
+        "id": "seed.it.vedph.epigraphy.technique"
+      },
+      {
+        "id": "seed.it.vedph.epigraphy.scripts"
+      },
+      {
+        "id": "seed.it.vedph.geo.asserted-locations"
+      },
+      {
+        "id": "seed.it.vedph.geo.asserted-toponyms"
+      },
+      {
+        "id": "seed.it.vedph.token-text"
+      },
+      {
+        "id": "seed.it.vedph.token-text-layer",
+        "options": {
+          "maxFragmentCount": 3
+        }
+      }
+    ],
+    "fragmentSeeders": [
+      {
+        "id": "seed.fr.it.vedph.apparatus"
+      },
+      {
+        "id": "seed.fr.it.vedph.comment",
+        "options": {
+          "languages": [ "eng", "ita" ],
+          "categories": [ "language.phonology", "language.syntax", "history" ]
+        }
+      },
+      {
+        "id": "seed.fr.it.vedph.chronology",
+        "options": {
+          "tags": [
+            "bat",
+            "prst",
+            "cos"
+          ]
+        }
+      },
+      {
+        "id": "seed.fr.it.vedph.epigraphy.ligatures"
+      },
+      {
+        "id": "seed.fr.it.vedph.orthography",
+        "options": {
+          "tags": [
+            "ph.c.occl.",
+            "ph.c.liq.",
+            "ph.c.nas."
+          ]
+        }
+      },
+      {
+        "id": "seed.fr.it.vedph.pin-links"
+      }
+    ]
+  }
+}
